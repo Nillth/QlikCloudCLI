@@ -53,8 +53,21 @@ internal static class TypeNames
 
     public static string ParameterType(Type type) => IsSequence(type) ? Format(type.GetGenericArguments()[0]) + "[]" : Format(type);
     public static bool IsSequence(Type type) => type.IsGenericType && SequenceTypes.Contains(type.GetGenericTypeDefinition().FullName!);
-    public static string Assignment(Type type, string expression)
+    public static string Assignment(Type type, string expression, string? publicType = null)
     {
+        if (publicType != null && publicType != ParameterType(type))
+        {
+            // Only contract-checked enum properties are normalized by grouping.
+            // Scalar casts are lifted for nullable enums; array conversion keeps
+            // nullable elements and materializes the exact SDK enum element type.
+            if (!EnumParameterContract.TryShape(type, out var shape))
+                throw new InvalidDataException("Unsupported normalized parameter binding: " + publicType + " -> " + Format(type));
+            if (!shape.Collection) return "(" + Format(type) + ")" + expression;
+            string converted = "global::System.Array.ConvertAll(" + expression + ", __qcEnumValue => (" + Format(shape.ValueType) + ")__qcEnumValue)";
+            if (IsSequence(type) && type.GetGenericTypeDefinition().FullName is "System.Collections.Generic.List`1" or "System.Collections.ObjectModel.Collection`1")
+                converted = "new " + Format(type) + "(" + converted + ")";
+            return expression + " == null ? null : " + converted;
+        }
         if (!IsSequence(type)) return expression;
         string definition = type.GetGenericTypeDefinition().FullName!;
         if (definition is "System.Collections.Generic.List`1" or "System.Collections.ObjectModel.Collection`1")
