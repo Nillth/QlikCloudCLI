@@ -65,7 +65,7 @@ public sealed class CommandParameter
 {
     public required string Name { get; set; }
     public required string ClrName { get; init; }
-    public required string Type { get; init; }
+    public required string Type { get; set; }
     public required string ClrType { get; init; }
     public bool Mandatory { get; init; }
     public bool PipelineByValue { get; init; }

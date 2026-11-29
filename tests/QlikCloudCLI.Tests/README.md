@@ -31,6 +31,8 @@ The inventory assertion checks every route's `(commandName, parameterSetName)` m
 
 Mock grouping cases exercise `Get-QCCollections` list and item dispatch, preserve list `-Id` filtering while `-CollectionId` selects an item, and test scalar and property ID pipelines. `Get-QCCollectionsItems` retains the mandatory parent collection and selects child detail with `-ItemId`; list false/zero values and each set's typed/raw response survive. Audits retain list `-Id` and use `-AuditId` for detail. Conflicting list/item arguments fail parameter binding before the mock receives any HTTP request. The tests do not promise mixed list/item pipeline records.
 
+When the snapshot includes Connectivity Direct Access Agent file routes, the grouping case invokes both list and detail sets with every connector enum value and checks the exact HTTP paths. It also verifies the shared public enum type in the catalog and rejects an invalid connector before HTTP. Generator fixtures cover equivalent and incompatible enum contracts independently of the upstream snapshot, including nullable values and collection conversions.
+
 The inventory also enforces the `QC` noun prefix for every endpoint and model constructor. Only `Connect-QlikCloud` and `Disconnect-QlikCloud` retain the old prefix; legacy command aliases are not exported. Handwritten connection commands are `Get-QCConnection` and `Receive-QCToken`; `Get-QlikUserAgent` and `Invoke-OpenApp` keep their existing names. The 16 shared Engine commands are listed separately in `engine-commands.json`. The module and CLR namespaces remain `QlikCloudCLI` and `QlikCloud`.
 
 `QlikCloudCLI/Build.ps1 -Test` also runs `tests/QlikEngine.Tests` in both supported

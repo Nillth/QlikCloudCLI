@@ -10,6 +10,8 @@
     <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.11.1" />
     <PackageReference Include="xunit" Version="2.9.2" />
     <PackageReference Include="xunit.runner.visualstudio" Version="2.8.2" PrivateAssets="all" />
+    <PackageReference Include="Microsoft.CodeAnalysis.CSharp" Version="4.11.0" />
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.3" />
     <ProjectReference Include="../../tools/QlikCloudCLI.Generator/QlikCloudCLI.Generator.csproj" />
     <ProjectReference Include="Fixtures/QlikCloud.csproj" ReferenceOutputAssembly="false" OutputItemType="FixtureAssembly" />
     <Compile Remove="Fixtures/**/*.cs" />

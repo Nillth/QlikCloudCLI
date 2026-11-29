@@ -333,6 +333,56 @@ Test-Case 'Collections list and item share one command without repurposing the I
     Assert-Equal 4 $fixture.Handler.Count 'Collection invocations did not dispatch exactly once each.'
 }
 
+Test-Case 'Equivalent enum parameter sets preserve connector wire values and route selection' {
+    $listPath = '/api/connectivity/direct-access-agents/{agentId}/connectors/{connectorType}/files'
+    $matches = @($operations | Where-Object { $_.api -eq 'connectivity/direct-access-agents' -and $_.httpMethod -ieq 'GET' -and $_.path -ceq $listPath })
+    # Older saved snapshots predate this API; generator fixtures always cover the
+    # same contract. A refreshed release additionally exercises the real SDK here.
+    if ($matches.Count -eq 0) { return }
+    Assert-Equal 1 $matches.Count 'Connector file list must have one catalog operation.'
+    $listOperation = $matches[0]
+    $detailOperation = Find-Operation 'connectivity/direct-access-agents' 'GET' ($listPath + '/{fileType}')
+    Assert-Equal $listOperation.commandName $detailOperation.commandName 'Equivalent enums must not force a separate detail command.'
+    Assert-Equal 'List' $listOperation.parameterSetName 'Connector list set changed.'
+    Assert-Equal 'ByFileType' $detailOperation.parameterSetName 'Connector detail set changed.'
+    $command = Get-Command $listOperation.commandName -Module $module.Name
+    $publicType = $command.Parameters['ConnectorType'].ParameterType
+    Assert-True $publicType.IsEnum 'ConnectorType must retain typed enum binding.'
+    foreach ($operation in @($listOperation, $detailOperation)) {
+        $parameter = @($operation.parameters | Where-Object name -CEQ 'ConnectorType')[0]
+        Assert-Equal (Format-CatalogType $publicType) $parameter.type 'Catalog must expose the actual shared parameter type.'
+    }
+
+    $fixture = New-Fixture
+    $values = @(
+        @{ Name = 'FileConnector'; Wire = 'file-connector' },
+        @{ Name = 'RestConnector'; Wire = 'rest-connector' },
+        @{ Name = 'OdbcConnector'; Wire = 'odbc-connector' }
+    )
+    foreach ($value in $values) {
+        foreach ($detail in @($false, $true)) {
+            $fixture.Handler.QueueJson(200, '{"result":["fixture-content"]}')
+            $parameters = @{ Connection = $fixture.Connection; AgentId = 'fixture-agent'; ConnectorType = $value.Name }
+            $expectedPath = '/api/connectivity/direct-access-agents/fixture-agent/connectors/' + $value.Wire + '/files'
+            if ($detail) {
+                $parameters.FileType = 'PlainTextConfiguration'
+                $expectedPath += '/PlainTextConfiguration'
+            }
+            $result = & $command @parameters
+            Assert-Equal 'fixture-content' ($result.Result -join ',') 'The selected SDK method did not return its response.'
+            $request = $fixture.Handler.Requests[$fixture.Handler.Count - 1]
+            Assert-Equal 'GET' $request.Method 'Enum conversion changed the HTTP method.'
+            Assert-Equal $expectedPath ([uri]$request.Uri).AbsolutePath 'Enum conversion changed a wire value or selected the wrong route.'
+        }
+    }
+    Assert-Equal 6 $fixture.Handler.Count 'List/detail invocations must each dispatch once.'
+    $failure = $null
+    try { & $command -Connection $fixture.Connection -AgentId 'fixture-agent' -ConnectorType 'NotAConnector' -ErrorAction Stop | Out-Null }
+    catch { $failure = $_ }
+    Assert-True ($null -ne $failure) 'Invalid enum input must fail during binding.'
+    Assert-Equal 6 $fixture.Handler.Count 'Invalid enum input must not send HTTP.'
+}
+
 Test-Case 'Grouped collection ID pipelines dispatch each scalar and property record' {
     $fixture = New-Fixture
     foreach ($id in @('scalar-one', 'scalar-two', 'object-one', 'object-two')) { $fixture.Handler.QueueJson(200, (New-CollectionJson $id)) }

@@ -56,7 +56,14 @@ public static class CommandGrouping
         foreach (var property in properties)
         {
             if (property.Value.Select(parameter => parameter.Type).Distinct(StringComparer.Ordinal).Count() != 1)
-                throw new InvalidDataException($"Command {commandName} has incompatible types for parameter {property.Key}: {string.Join(", ", property.Value.Select(parameter => parameter.Type).Distinct())}. Split the detail route with explicit command naming policy.");
+            {
+                // Routes are already ordered parent first. Keep that public enum
+                // while preserving each route's original SDK binding for conversion.
+                var canonical = property.Value[0];
+                if (!property.Value.All(parameter => EnumParameterContract.Equivalent(canonical.ReflectedType, parameter.ReflectedType)))
+                    throw new InvalidDataException($"Command {commandName} has incompatible types for parameter {property.Key}: {string.Join(", ", property.Value.Select(parameter => parameter.Type).Distinct())}. Split the detail route with explicit command naming policy.");
+                foreach (var parameter in property.Value) parameter.Type = canonical.Type;
+            }
             // PowerShell treats names without case sensitivity; C# properties do not.
             foreach (var parameter in property.Value) parameter.Name = property.Key;
         }

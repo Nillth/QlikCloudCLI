@@ -59,7 +59,7 @@ internal static class SourceRenderer
             output.AppendLine("                    {");
             output.Append("                        var client = new global::").Append(command.ClientType).AppendLine("(Connection.QCSClient.Config);");
             output.Append("                        return (object)await client.").Append(command.MethodName).Append('(')
-                .Append(string.Join(", ", command.Parameters.Select(p => TypeNames.Assignment(p.ReflectedType, p.Name)).Append("cancellationToken")))
+                .Append(string.Join(", ", command.Parameters.Select(p => TypeNames.Assignment(p.ReflectedType, p.Name, p.Type)).Append("cancellationToken")))
                 .AppendLine(").ConfigureAwait(false);");
             output.Append("                    }, target, ").Append(Literal(command.CommandName)).Append(", ").Append(command.SupportsShouldProcess ? "true" : "false").AppendLine(");");
             output.AppendLine("                    return;");
