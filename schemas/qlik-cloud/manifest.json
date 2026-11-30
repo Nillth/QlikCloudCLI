@@ -93,7 +93,7 @@
     },
     {
       "api": "connectivity/direct-access-agents",
-      "sha256": "340eb2eb78cfd5929d9568624c4a39d0e19b284fac739d68f9d5d03aa4c007f4"
+      "sha256": "76efb48465e03533682db723c65d912cd53c58beeea6660aa989d3c299f7f6a3"
     },
     {
       "api": "consumption",
@@ -141,15 +141,15 @@
     },
     {
       "api": "data-governance/data-contracts",
-      "sha256": "bc058e0acc615c41b100a8445585277d52862ea10d2f5f40499110382fa66571"
+      "sha256": "17111fa097dd1cd0623434fe3e356820d6f238d13c9f74263d59f758d774b445"
     },
     {
       "api": "data-governance/data-products",
-      "sha256": "2325008040238309ddda6b214926161cdf2ee1e15e940637285fdd0963d26473"
+      "sha256": "0056304f9c046b7a6277a5776fad8356a96301691216a870082bab02e709d11b"
     },
     {
       "api": "data-governance/data-qualities",
-      "sha256": "f113520d2fd8e5f465fb832cf717328551137b6e4881fe3a6a7a9dfa43ce2ddb"
+      "sha256": "d6e613bdf54c72bddebf5f81d5e4e899396c9f7c3b6b2e3386dd55b4cdfe0e0e"
     },
     {
       "api": "data-governance/semantic-types",
@@ -165,7 +165,7 @@
     },
     {
       "api": "data-sets",
-      "sha256": "a942873da08a96b96858d62db9f7ce26636957ecf09b9d413a3c54ce928f1e96"
+      "sha256": "0d1bfc8506af94ebdcf65f753344c59ede88f9125664cf140c923acb6e4a1246"
     },
     {
       "api": "data-sources",
@@ -173,15 +173,15 @@
     },
     {
       "api": "data-stores",
-      "sha256": "81033edbb71c6a3394ec487df04e58da6ffb91d9c20f82c7347bb2baace39ceb"
+      "sha256": "aa4d757583c946b286726f90f8daffd399dad42d6a094250ebfc76b08e7fd053"
     },
     {
       "api": "di-projects",
-      "sha256": "0bf019cbadb63007dd31bc29684209b3e6cbce8a970d1f75926c0423d868c60a"
+      "sha256": "720e80bc56a65773c136ddef03156b6b5c7811dcd9fad90aa41af123485fd2b0"
     },
     {
       "api": "direct-access-agents",
-      "sha256": "88fb6d6505f2ee50825a9ea739468aa2aefb0231515d18d3b9e0494e5e7f92d0"
+      "sha256": "4867bed30aa4afecb7ac44545fca6984f55b4a3f6c48c28aecdbd1c0ab3cca9c"
     },
     {
       "api": "encryption",
@@ -189,7 +189,7 @@
     },
     {
       "api": "extensions",
-      "sha256": "1fbe9945a2f68a3f409a52c5b163f5fe6b3a8a1d130831a86420cd8cfb9ccfcf"
+      "sha256": "331d635ebd0490e9f4d6c590891ebce9506a0618b721ef294433cd04d0a93fc2"
     },
     {
       "api": "glossaries",
@@ -225,7 +225,7 @@
     },
     {
       "api": "ml",
-      "sha256": "4c0d0e1bcc47f7efd38b0666adbb4a5a112320bd5d0d9cc5682798235cd91c84"
+      "sha256": "984620bbab3ae39667a7af5f9945cb952872c7495b31731e997d1d6bb1ebefaa"
     },
     {
       "api": "notes",
@@ -237,11 +237,11 @@
     },
     {
       "api": "oauth",
-      "sha256": "7dcc7c76f84dd839ff49c68832b89b765a32b270277f07f7c885999a898635f8"
+      "sha256": "29513c9afa30155f34fc6b24aa3c00904546896b789c93afb397d36df8a82e5d"
     },
     {
       "api": "oauth-clients",
-      "sha256": "60e6baf3e47331cc52cd368fb28878a2bbe6514e81ed8677ebc26ae7ede0afa5"
+      "sha256": "34c7da9135af659491a22a6243a13a73361c47fb8848c8b38e0fcc5d67fa76d3"
     },
     {
       "api": "oauth-tokens",
@@ -257,7 +257,7 @@
     },
     {
       "api": "reload-tasks",
-      "sha256": "26ca90359a155eba96dcacf7e7b6df8adea0165b786b4ae46ef3b1bda2f466f1"
+      "sha256": "78f9732015ff762178121d8441f9fd90438dd5ab9a77bd8252df66653a654d72"
     },
     {
       "api": "reloads",
@@ -269,7 +269,7 @@
     },
     {
       "api": "reports",
-      "sha256": "d619603fb5d723b7ef9c0bbdfdf7ed1bbf15a36124eb421f9f7ba5bbb82b7afd"
+      "sha256": "3240f92ba8e154fe53aa9aa2c56e97d551c4ec0423b8c3022c176f4e5b9d5488"
     },
     {
       "api": "roles",
@@ -277,11 +277,11 @@
     },
     {
       "api": "scheduling/tasks",
-      "sha256": "17eb2510a10815d63b00384bc3f8e18f18b16b50382d5b94cc6df04e9a6d8b8e"
+      "sha256": "39e091a2670b00098be8a83f52a8887831b52a61cfde30cddcd4b4c0b4d42c9f"
     },
     {
       "api": "sharing-tasks",
-      "sha256": "1547332a2332b5ce84b2550770e939f9ab6b15448dc6e8708fa085b63b65eb66"
+      "sha256": "d81bce373baee590a1122347664a724b54850580b441a78716ba21f8b7d3bd58"
     },
     {
       "api": "spaces",
@@ -329,7 +329,7 @@
     },
     {
       "api": "webhooks",
-      "sha256": "b47fbf065c059df924eb350f876dae646a40b23dc994d3773e658506f3dedda7"
+      "sha256": "2601d870b5f87423afcb4f3bf3e92ebacaa7c0fe76a5849339ca21ca47c1802a"
     },
     {
       "api": "workflows/automation-connections",
@@ -435,7 +435,7 @@
     },
     {
       "path": "connectivity/direct-access-agents.json",
-      "sha256": "340eb2eb78cfd5929d9568624c4a39d0e19b284fac739d68f9d5d03aa4c007f4"
+      "sha256": "76efb48465e03533682db723c65d912cd53c58beeea6660aa989d3c299f7f6a3"
     },
     {
       "path": "consumption.json",
@@ -483,15 +483,15 @@
     },
     {
       "path": "data-governance/data-contracts.json",
-      "sha256": "bc058e0acc615c41b100a8445585277d52862ea10d2f5f40499110382fa66571"
+      "sha256": "17111fa097dd1cd0623434fe3e356820d6f238d13c9f74263d59f758d774b445"
     },
     {
       "path": "data-governance/data-products.json",
-      "sha256": "2325008040238309ddda6b214926161cdf2ee1e15e940637285fdd0963d26473"
+      "sha256": "0056304f9c046b7a6277a5776fad8356a96301691216a870082bab02e709d11b"
     },
     {
       "path": "data-governance/data-qualities.json",
-      "sha256": "f113520d2fd8e5f465fb832cf717328551137b6e4881fe3a6a7a9dfa43ce2ddb"
+      "sha256": "d6e613bdf54c72bddebf5f81d5e4e899396c9f7c3b6b2e3386dd55b4cdfe0e0e"
     },
     {
       "path": "data-governance/semantic-types.json",
@@ -507,7 +507,7 @@
     },
     {
       "path": "data-sets.json",
-      "sha256": "a942873da08a96b96858d62db9f7ce26636957ecf09b9d413a3c54ce928f1e96"
+      "sha256": "0d1bfc8506af94ebdcf65f753344c59ede88f9125664cf140c923acb6e4a1246"
     },
     {
       "path": "data-sources.json",
@@ -515,15 +515,15 @@
     },
     {
       "path": "data-stores.json",
-      "sha256": "81033edbb71c6a3394ec487df04e58da6ffb91d9c20f82c7347bb2baace39ceb"
+      "sha256": "aa4d757583c946b286726f90f8daffd399dad42d6a094250ebfc76b08e7fd053"
     },
     {
       "path": "di-projects.json",
-      "sha256": "0bf019cbadb63007dd31bc29684209b3e6cbce8a970d1f75926c0423d868c60a"
+      "sha256": "720e80bc56a65773c136ddef03156b6b5c7811dcd9fad90aa41af123485fd2b0"
     },
     {
       "path": "direct-access-agents.json",
-      "sha256": "88fb6d6505f2ee50825a9ea739468aa2aefb0231515d18d3b9e0494e5e7f92d0"
+      "sha256": "4867bed30aa4afecb7ac44545fca6984f55b4a3f6c48c28aecdbd1c0ab3cca9c"
     },
     {
       "path": "encryption.json",
@@ -531,7 +531,7 @@
     },
     {
       "path": "extensions.json",
-      "sha256": "1fbe9945a2f68a3f409a52c5b163f5fe6b3a8a1d130831a86420cd8cfb9ccfcf"
+      "sha256": "331d635ebd0490e9f4d6c590891ebce9506a0618b721ef294433cd04d0a93fc2"
     },
     {
       "path": "glossaries.json",
@@ -567,7 +567,7 @@
     },
     {
       "path": "ml.json",
-      "sha256": "4c0d0e1bcc47f7efd38b0666adbb4a5a112320bd5d0d9cc5682798235cd91c84"
+      "sha256": "984620bbab3ae39667a7af5f9945cb952872c7495b31731e997d1d6bb1ebefaa"
     },
     {
       "path": "notes.json",
@@ -579,7 +579,7 @@
     },
     {
       "path": "oauth-clients.json",
-      "sha256": "60e6baf3e47331cc52cd368fb28878a2bbe6514e81ed8677ebc26ae7ede0afa5"
+      "sha256": "34c7da9135af659491a22a6243a13a73361c47fb8848c8b38e0fcc5d67fa76d3"
     },
     {
       "path": "oauth-tokens.json",
@@ -587,7 +587,7 @@
     },
     {
       "path": "oauth.json",
-      "sha256": "7dcc7c76f84dd839ff49c68832b89b765a32b270277f07f7c885999a898635f8"
+      "sha256": "29513c9afa30155f34fc6b24aa3c00904546896b789c93afb397d36df8a82e5d"
     },
     {
       "path": "questions.json",
@@ -599,7 +599,7 @@
     },
     {
       "path": "reload-tasks.json",
-      "sha256": "26ca90359a155eba96dcacf7e7b6df8adea0165b786b4ae46ef3b1bda2f466f1"
+      "sha256": "78f9732015ff762178121d8441f9fd90438dd5ab9a77bd8252df66653a654d72"
     },
     {
       "path": "reloads.json",
@@ -611,7 +611,7 @@
     },
     {
       "path": "reports.json",
-      "sha256": "d619603fb5d723b7ef9c0bbdfdf7ed1bbf15a36124eb421f9f7ba5bbb82b7afd"
+      "sha256": "3240f92ba8e154fe53aa9aa2c56e97d551c4ec0423b8c3022c176f4e5b9d5488"
     },
     {
       "path": "roles.json",
@@ -619,11 +619,11 @@
     },
     {
       "path": "scheduling/tasks.json",
-      "sha256": "17eb2510a10815d63b00384bc3f8e18f18b16b50382d5b94cc6df04e9a6d8b8e"
+      "sha256": "39e091a2670b00098be8a83f52a8887831b52a61cfde30cddcd4b4c0b4d42c9f"
     },
     {
       "path": "sharing-tasks.json",
-      "sha256": "1547332a2332b5ce84b2550770e939f9ab6b15448dc6e8708fa085b63b65eb66"
+      "sha256": "d81bce373baee590a1122347664a724b54850580b441a78716ba21f8b7d3bd58"
     },
     {
       "path": "spaces.json",
@@ -671,7 +671,7 @@
     },
     {
       "path": "webhooks.json",
-      "sha256": "b47fbf065c059df924eb350f876dae646a40b23dc994d3773e658506f3dedda7"
+      "sha256": "2601d870b5f87423afcb4f3bf3e92ebacaa7c0fe76a5849339ca21ca47c1802a"
     },
     {
       "path": "workflows/automation-connections.json",
