@@ -45,7 +45,7 @@
     },
     {
       "api": "apps",
-      "sha256": "e101be682ecbf5d3be5127c19a4ad7190d36033977c08cba647fdcaa05e2bf36"
+      "sha256": "8515211f337ebd4548fd365a74034b9141b749c9dd63dddbd440afaa7fb7dc49"
     },
     {
       "api": "assistants",
@@ -141,15 +141,15 @@
     },
     {
       "api": "data-governance/data-contracts",
-      "sha256": "17111fa097dd1cd0623434fe3e356820d6f238d13c9f74263d59f758d774b445"
+      "sha256": "1258dc1d336636d5caa16c0ce174167dd47717f2f355cfa1635607d844d11211"
     },
     {
       "api": "data-governance/data-products",
-      "sha256": "0056304f9c046b7a6277a5776fad8356a96301691216a870082bab02e709d11b"
+      "sha256": "795305c3afe9a6674ff65fa40953dcdfbfded570e215cf465cdf333d56250c34"
     },
     {
       "api": "data-governance/data-qualities",
-      "sha256": "d6e613bdf54c72bddebf5f81d5e4e899396c9f7c3b6b2e3386dd55b4cdfe0e0e"
+      "sha256": "bc2c43c079c5a196ff12cec0f173ef74287e1301a2dd26bb8b4bca5af984b4dc"
     },
     {
       "api": "data-governance/semantic-types",
@@ -157,7 +157,7 @@
     },
     {
       "api": "data-governance/trust-scores",
-      "sha256": "e5972cbd6fd09de120796fd1a635270a79c9e963bcdf9fb02a9c5ac3b5bcf5c2"
+      "sha256": "f648727686f1b2dd0262edcef1c259a2efc716aad49aaec68a4661164e18b1da"
     },
     {
       "api": "data-qualities",
@@ -165,7 +165,7 @@
     },
     {
       "api": "data-sets",
-      "sha256": "0d1bfc8506af94ebdcf65f753344c59ede88f9125664cf140c923acb6e4a1246"
+      "sha256": "af7907bc741417f4aa1aa2a4aa85fe74cee8ecc3e4e4455868f0b02fcef98b79"
     },
     {
       "api": "data-sources",
@@ -173,7 +173,7 @@
     },
     {
       "api": "data-stores",
-      "sha256": "aa4d757583c946b286726f90f8daffd399dad42d6a094250ebfc76b08e7fd053"
+      "sha256": "11f9216bab04fe6d740f143c09e832eba998a79a81ed5b6e7a4b68be230948ce"
     },
     {
       "api": "di-projects",
@@ -225,7 +225,7 @@
     },
     {
       "api": "ml",
-      "sha256": "984620bbab3ae39667a7af5f9945cb952872c7495b31731e997d1d6bb1ebefaa"
+      "sha256": "618ae73444037059e2f3d4f067140ea68de5c97dafa8ffbd07e5fca9dd1e0118"
     },
     {
       "api": "notes",
@@ -241,7 +241,7 @@
     },
     {
       "api": "oauth-clients",
-      "sha256": "34c7da9135af659491a22a6243a13a73361c47fb8848c8b38e0fcc5d67fa76d3"
+      "sha256": "2fa5e1e4331de26d15e5c95ad89b40ff0939d107bc2af5b49f317a134b2911d4"
     },
     {
       "api": "oauth-tokens",
@@ -387,7 +387,7 @@
     },
     {
       "path": "apps.json",
-      "sha256": "e101be682ecbf5d3be5127c19a4ad7190d36033977c08cba647fdcaa05e2bf36"
+      "sha256": "8515211f337ebd4548fd365a74034b9141b749c9dd63dddbd440afaa7fb7dc49"
     },
     {
       "path": "assistants.json",
@@ -483,15 +483,15 @@
     },
     {
       "path": "data-governance/data-contracts.json",
-      "sha256": "17111fa097dd1cd0623434fe3e356820d6f238d13c9f74263d59f758d774b445"
+      "sha256": "1258dc1d336636d5caa16c0ce174167dd47717f2f355cfa1635607d844d11211"
     },
     {
       "path": "data-governance/data-products.json",
-      "sha256": "0056304f9c046b7a6277a5776fad8356a96301691216a870082bab02e709d11b"
+      "sha256": "795305c3afe9a6674ff65fa40953dcdfbfded570e215cf465cdf333d56250c34"
     },
     {
       "path": "data-governance/data-qualities.json",
-      "sha256": "d6e613bdf54c72bddebf5f81d5e4e899396c9f7c3b6b2e3386dd55b4cdfe0e0e"
+      "sha256": "bc2c43c079c5a196ff12cec0f173ef74287e1301a2dd26bb8b4bca5af984b4dc"
     },
     {
       "path": "data-governance/semantic-types.json",
@@ -499,7 +499,7 @@
     },
     {
       "path": "data-governance/trust-scores.json",
-      "sha256": "e5972cbd6fd09de120796fd1a635270a79c9e963bcdf9fb02a9c5ac3b5bcf5c2"
+      "sha256": "f648727686f1b2dd0262edcef1c259a2efc716aad49aaec68a4661164e18b1da"
     },
     {
       "path": "data-qualities.json",
@@ -507,7 +507,7 @@
     },
     {
       "path": "data-sets.json",
-      "sha256": "0d1bfc8506af94ebdcf65f753344c59ede88f9125664cf140c923acb6e4a1246"
+      "sha256": "af7907bc741417f4aa1aa2a4aa85fe74cee8ecc3e4e4455868f0b02fcef98b79"
     },
     {
       "path": "data-sources.json",
@@ -515,7 +515,7 @@
     },
     {
       "path": "data-stores.json",
-      "sha256": "aa4d757583c946b286726f90f8daffd399dad42d6a094250ebfc76b08e7fd053"
+      "sha256": "11f9216bab04fe6d740f143c09e832eba998a79a81ed5b6e7a4b68be230948ce"
     },
     {
       "path": "di-projects.json",
@@ -567,7 +567,7 @@
     },
     {
       "path": "ml.json",
-      "sha256": "984620bbab3ae39667a7af5f9945cb952872c7495b31731e997d1d6bb1ebefaa"
+      "sha256": "618ae73444037059e2f3d4f067140ea68de5c97dafa8ffbd07e5fca9dd1e0118"
     },
     {
       "path": "notes.json",
@@ -579,7 +579,7 @@
     },
     {
       "path": "oauth-clients.json",
-      "sha256": "34c7da9135af659491a22a6243a13a73361c47fb8848c8b38e0fcc5d67fa76d3"
+      "sha256": "2fa5e1e4331de26d15e5c95ad89b40ff0939d107bc2af5b49f317a134b2911d4"
     },
     {
       "path": "oauth-tokens.json",
