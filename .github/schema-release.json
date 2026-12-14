@@ -1,37 +1,49 @@
 {
   "formatVersion": 2,
-  "version": "2.2.4",
-  "previousVersion": "2.2.3",
-  "schemaDigest": "9db13d38161b3b647347d1709995ddea873b17199b70092e51a460cf9e79514e",
+  "version": "2.2.5",
+  "previousVersion": "2.2.4",
+  "schemaDigest": "963868dc49a95dbc31ec04edd4e6fa65ff9b15fdcb049bf06eb587a3374dede9",
   "changedApis": [
+    "analytics/reloads",
+    "analytics/discovery-agent/adaptive-cards",
     "apps",
     "data-governance/data-contracts",
     "data-governance/data-products",
-    "data-governance/data-qualities",
-    "data-governance/trust-scores",
-    "data-sets",
-    "data-stores",
     "ml",
-    "oauth-clients"
+    "oauth",
+    "reloads",
+    "reports",
+    "tenant-settings",
+    "tenants"
   ],
   "releaseNotes": [],
   "schemaChanges": {
-    "addedApis": [],
+    "addedApis": [
+      "analytics/reloads"
+    ],
     "changedApis": [
+      "analytics/discovery-agent/adaptive-cards",
       "apps",
       "data-governance/data-contracts",
       "data-governance/data-products",
-      "data-governance/data-qualities",
-      "data-governance/trust-scores",
-      "data-sets",
-      "data-stores",
       "ml",
-      "oauth-clients"
+      "oauth",
+      "reloads",
+      "reports",
+      "tenant-settings",
+      "tenants"
     ],
     "deprecatedApis": [],
     "removedApis": [],
-    "addedOperations": [],
-    "deprecatedOperations": [],
+    "addedOperations": [
+      "analytics/reloads GET /api/analytics/reloads",
+      "analytics/reloads GET /api/analytics/reloads/{reloadId}",
+      "analytics/reloads POST /api/analytics/reloads",
+      "analytics/reloads POST /api/analytics/reloads/{reloadId}/actions/cancel"
+    ],
+    "deprecatedOperations": [
+      "tenants POST /api/v1/tenants"
+    ],
     "removedOperations": [],
     "currentDeprecatedApis": [],
     "currentDeprecatedOperations": [
@@ -97,6 +109,7 @@
       "reload-tasks POST /api/v1/reload-tasks",
       "reload-tasks PUT /api/v1/reload-tasks/{taskId}",
       "tenant-settings POST /api/v1/tenant-settings/actions/toggle-cross-region-data-processing",
+      "tenants POST /api/v1/tenants",
       "transports PATCH /api/v1/transports/email-config",
       "webhooks DELETE /api/v1/webhooks/{id}",
       "webhooks GET /api/v1/webhooks",

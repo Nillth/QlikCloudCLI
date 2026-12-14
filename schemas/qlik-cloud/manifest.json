@@ -21,7 +21,7 @@
     },
     {
       "api": "analytics/discovery-agent/adaptive-cards",
-      "sha256": "7e9ad3b99bf099f06405aa670da08fc163d34a0deddd84e227d8ea266546a852"
+      "sha256": "f2a0aa0755d3dc608a40d412ad5b207a5166e18f887af0939e14609931b556a0"
     },
     {
       "api": "analytics/odag-apps",
@@ -40,12 +40,16 @@
       "sha256": "230267cbb6b62b1252ce4d83c0ec11be38b3abf5ee36eb499b6cc56b7c6805e1"
     },
     {
+      "api": "analytics/reloads",
+      "sha256": "fd054ae4a071d815e3ee4f864b61f75603a7e38c2b76abbd1d2907718ce015b7"
+    },
+    {
       "api": "api-keys",
       "sha256": "11bd469b7f31d8359911819c9263a635c047d437265d6102904aa5f3ca2451da"
     },
     {
       "api": "apps",
-      "sha256": "8515211f337ebd4548fd365a74034b9141b749c9dd63dddbd440afaa7fb7dc49"
+      "sha256": "2913b357d3def0e275302d234038314a72c0aaf991f1821435661bfdc1929671"
     },
     {
       "api": "assistants",
@@ -141,11 +145,11 @@
     },
     {
       "api": "data-governance/data-contracts",
-      "sha256": "1258dc1d336636d5caa16c0ce174167dd47717f2f355cfa1635607d844d11211"
+      "sha256": "1027fb358027109e79ac418d6dd84532b3d1e1e097452006ca5d30165665d0fa"
     },
     {
       "api": "data-governance/data-products",
-      "sha256": "795305c3afe9a6674ff65fa40953dcdfbfded570e215cf465cdf333d56250c34"
+      "sha256": "93cbdbd7e8b80c1c009410ba363d5698e6ccd693e2eaed2c6cb85ee557518beb"
     },
     {
       "api": "data-governance/data-qualities",
@@ -225,7 +229,7 @@
     },
     {
       "api": "ml",
-      "sha256": "618ae73444037059e2f3d4f067140ea68de5c97dafa8ffbd07e5fca9dd1e0118"
+      "sha256": "f1e2d70d4061a77adc62679827d7ec740c274647e13366145d90835fdd18f662"
     },
     {
       "api": "notes",
@@ -237,7 +241,7 @@
     },
     {
       "api": "oauth",
-      "sha256": "29513c9afa30155f34fc6b24aa3c00904546896b789c93afb397d36df8a82e5d"
+      "sha256": "054fdc70ac573206035b3cc782b5770279cec583a6eaa2bd02c1f1932ddb645c"
     },
     {
       "api": "oauth-clients",
@@ -261,7 +265,7 @@
     },
     {
       "api": "reloads",
-      "sha256": "6f50623539093e70c5080983d05f2d1dd2167ea55655f999742be8ee755339cf"
+      "sha256": "e951e5cc14d38f906a0de1d1e308f05b1dc9b97bbd8f3a2ca3e463bd7342c6df"
     },
     {
       "api": "report-templates",
@@ -269,7 +273,7 @@
     },
     {
       "api": "reports",
-      "sha256": "3240f92ba8e154fe53aa9aa2c56e97d551c4ec0423b8c3022c176f4e5b9d5488"
+      "sha256": "0818e67a265145e82dca743e21e7a3293ac2bbab15e1154e0af82b4bfcf61593"
     },
     {
       "api": "roles",
@@ -297,11 +301,11 @@
     },
     {
       "api": "tenant-settings",
-      "sha256": "09068e3bdb1e91ddbcbd88a6366826f9cabcc27786efde9451478c5952ebaae7"
+      "sha256": "440736d38694e9d65c09909208142e40a2ec47c459d0814ac3753c840d41b795"
     },
     {
       "api": "tenants",
-      "sha256": "cf3f1a0f08c19f2f31a9d2e5fae3af24aa33a443740e1fc91fffebed41adafa0"
+      "sha256": "cb21412cbc00e8048cf1ec6eb9ef54a92654fe6f66f00792aa49c962cbbe0f8f"
     },
     {
       "api": "themes",
@@ -363,7 +367,7 @@
     },
     {
       "path": "analytics/discovery-agent/adaptive-cards.json",
-      "sha256": "7e9ad3b99bf099f06405aa670da08fc163d34a0deddd84e227d8ea266546a852"
+      "sha256": "f2a0aa0755d3dc608a40d412ad5b207a5166e18f887af0939e14609931b556a0"
     },
     {
       "path": "analytics/odag-apps.json",
@@ -382,12 +386,16 @@
       "sha256": "230267cbb6b62b1252ce4d83c0ec11be38b3abf5ee36eb499b6cc56b7c6805e1"
     },
     {
+      "path": "analytics/reloads.json",
+      "sha256": "fd054ae4a071d815e3ee4f864b61f75603a7e38c2b76abbd1d2907718ce015b7"
+    },
+    {
       "path": "api-keys.json",
       "sha256": "11bd469b7f31d8359911819c9263a635c047d437265d6102904aa5f3ca2451da"
     },
     {
       "path": "apps.json",
-      "sha256": "8515211f337ebd4548fd365a74034b9141b749c9dd63dddbd440afaa7fb7dc49"
+      "sha256": "2913b357d3def0e275302d234038314a72c0aaf991f1821435661bfdc1929671"
     },
     {
       "path": "assistants.json",
@@ -483,11 +491,11 @@
     },
     {
       "path": "data-governance/data-contracts.json",
-      "sha256": "1258dc1d336636d5caa16c0ce174167dd47717f2f355cfa1635607d844d11211"
+      "sha256": "1027fb358027109e79ac418d6dd84532b3d1e1e097452006ca5d30165665d0fa"
     },
     {
       "path": "data-governance/data-products.json",
-      "sha256": "795305c3afe9a6674ff65fa40953dcdfbfded570e215cf465cdf333d56250c34"
+      "sha256": "93cbdbd7e8b80c1c009410ba363d5698e6ccd693e2eaed2c6cb85ee557518beb"
     },
     {
       "path": "data-governance/data-qualities.json",
@@ -567,7 +575,7 @@
     },
     {
       "path": "ml.json",
-      "sha256": "618ae73444037059e2f3d4f067140ea68de5c97dafa8ffbd07e5fca9dd1e0118"
+      "sha256": "f1e2d70d4061a77adc62679827d7ec740c274647e13366145d90835fdd18f662"
     },
     {
       "path": "notes.json",
@@ -587,7 +595,7 @@
     },
     {
       "path": "oauth.json",
-      "sha256": "29513c9afa30155f34fc6b24aa3c00904546896b789c93afb397d36df8a82e5d"
+      "sha256": "054fdc70ac573206035b3cc782b5770279cec583a6eaa2bd02c1f1932ddb645c"
     },
     {
       "path": "questions.json",
@@ -603,7 +611,7 @@
     },
     {
       "path": "reloads.json",
-      "sha256": "6f50623539093e70c5080983d05f2d1dd2167ea55655f999742be8ee755339cf"
+      "sha256": "e951e5cc14d38f906a0de1d1e308f05b1dc9b97bbd8f3a2ca3e463bd7342c6df"
     },
     {
       "path": "report-templates.json",
@@ -611,7 +619,7 @@
     },
     {
       "path": "reports.json",
-      "sha256": "3240f92ba8e154fe53aa9aa2c56e97d551c4ec0423b8c3022c176f4e5b9d5488"
+      "sha256": "0818e67a265145e82dca743e21e7a3293ac2bbab15e1154e0af82b4bfcf61593"
     },
     {
       "path": "roles.json",
@@ -639,11 +647,11 @@
     },
     {
       "path": "tenant-settings.json",
-      "sha256": "09068e3bdb1e91ddbcbd88a6366826f9cabcc27786efde9451478c5952ebaae7"
+      "sha256": "440736d38694e9d65c09909208142e40a2ec47c459d0814ac3753c840d41b795"
     },
     {
       "path": "tenants.json",
-      "sha256": "cf3f1a0f08c19f2f31a9d2e5fae3af24aa33a443740e1fc91fffebed41adafa0"
+      "sha256": "cb21412cbc00e8048cf1ec6eb9ef54a92654fe6f66f00792aa49c962cbbe0f8f"
     },
     {
       "path": "themes.json",
