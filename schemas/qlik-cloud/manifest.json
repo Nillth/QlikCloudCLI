@@ -17,7 +17,7 @@
     },
     {
       "api": "analytics/change-stores",
-      "sha256": "add7f230ac553cbd714671578c3f2085da1569a5947a6e18daa9486b885f286d"
+      "sha256": "95d4f3387121c9fd1d1f7fd3b7b5ba04e48ce49889e862503ef0772263370665"
     },
     {
       "api": "analytics/discovery-agent/adaptive-cards",
@@ -85,7 +85,7 @@
     },
     {
       "api": "brands",
-      "sha256": "bb4170574850c9ced373edb00de9d11028f299be928a8ef4e12f6e31102dac91"
+      "sha256": "b4c8cefff3b20f6ff53fd51747e570ec54823ae69af20d3d0795543d1f726c30"
     },
     {
       "api": "collections",
@@ -149,19 +149,31 @@
     },
     {
       "api": "data-governance/data-products",
-      "sha256": "93cbdbd7e8b80c1c009410ba363d5698e6ccd693e2eaed2c6cb85ee557518beb"
+      "sha256": "3ba5a149d2a8131159f8d9497724c0a1ccd47513484dbaac914239ce08f5afe6"
     },
     {
       "api": "data-governance/data-qualities",
-      "sha256": "bc2c43c079c5a196ff12cec0f173ef74287e1301a2dd26bb8b4bca5af984b4dc"
+      "sha256": "1d1d907f726b587a0da83b807d8ed52da4970f29617f7d41129df54e9ef79a28"
+    },
+    {
+      "api": "data-governance/data-quality-rules",
+      "sha256": "905e7b14cb4e45b6605b3bcb835a2b6e8350ab492b1894db707a9c6b0a7358a7"
     },
     {
       "api": "data-governance/semantic-types",
-      "sha256": "3b9218177e18d796c86e0cccce2269d89371d8c1a0d745104e7568734daafb85"
+      "sha256": "40eabeb386f66f5acbe9965ae1e7d4b3173b9b203d50c6bac22a5c2a92f8f185"
     },
     {
       "api": "data-governance/trust-scores",
       "sha256": "f648727686f1b2dd0262edcef1c259a2efc716aad49aaec68a4661164e18b1da"
+    },
+    {
+      "api": "data-pipelines/async-actions",
+      "sha256": "67a87b3bb0a461ad86320804d923f3dcb232b239338aa163351447e95889498b"
+    },
+    {
+      "api": "data-pipelines/projects",
+      "sha256": "8f50d3ed5c28a097f29709d76a2895c2b4528be469737d40de62159d048dd7cd"
     },
     {
       "api": "data-qualities",
@@ -229,7 +241,7 @@
     },
     {
       "api": "ml",
-      "sha256": "f1e2d70d4061a77adc62679827d7ec740c274647e13366145d90835fdd18f662"
+      "sha256": "5fa388ebb4de4add957ade193d0e4aec0322c46371afb4003adf558f30cf6c52"
     },
     {
       "api": "notes",
@@ -281,7 +293,7 @@
     },
     {
       "api": "scheduling/tasks",
-      "sha256": "39e091a2670b00098be8a83f52a8887831b52a61cfde30cddcd4b4c0b4d42c9f"
+      "sha256": "8b025954b116c4449fc214c96e0751ab5d87bb713aff1bd7b310a515fd75cc65"
     },
     {
       "api": "sharing-tasks",
@@ -289,7 +301,7 @@
     },
     {
       "api": "spaces",
-      "sha256": "2ea054035f43277a9cd7f7c54df14bc5732d3729e96141fe1c1ca8edcf042939"
+      "sha256": "7f80d272d043a62a5601260d44e5a2b96771db73bb7ff066300d0093446088fe"
     },
     {
       "api": "tasks",
@@ -363,7 +375,7 @@
     },
     {
       "path": "analytics/change-stores.json",
-      "sha256": "add7f230ac553cbd714671578c3f2085da1569a5947a6e18daa9486b885f286d"
+      "sha256": "95d4f3387121c9fd1d1f7fd3b7b5ba04e48ce49889e862503ef0772263370665"
     },
     {
       "path": "analytics/discovery-agent/adaptive-cards.json",
@@ -431,7 +443,7 @@
     },
     {
       "path": "brands.json",
-      "sha256": "bb4170574850c9ced373edb00de9d11028f299be928a8ef4e12f6e31102dac91"
+      "sha256": "b4c8cefff3b20f6ff53fd51747e570ec54823ae69af20d3d0795543d1f726c30"
     },
     {
       "path": "collections.json",
@@ -495,19 +507,31 @@
     },
     {
       "path": "data-governance/data-products.json",
-      "sha256": "93cbdbd7e8b80c1c009410ba363d5698e6ccd693e2eaed2c6cb85ee557518beb"
+      "sha256": "3ba5a149d2a8131159f8d9497724c0a1ccd47513484dbaac914239ce08f5afe6"
     },
     {
       "path": "data-governance/data-qualities.json",
-      "sha256": "bc2c43c079c5a196ff12cec0f173ef74287e1301a2dd26bb8b4bca5af984b4dc"
+      "sha256": "1d1d907f726b587a0da83b807d8ed52da4970f29617f7d41129df54e9ef79a28"
+    },
+    {
+      "path": "data-governance/data-quality-rules.json",
+      "sha256": "905e7b14cb4e45b6605b3bcb835a2b6e8350ab492b1894db707a9c6b0a7358a7"
     },
     {
       "path": "data-governance/semantic-types.json",
-      "sha256": "3b9218177e18d796c86e0cccce2269d89371d8c1a0d745104e7568734daafb85"
+      "sha256": "40eabeb386f66f5acbe9965ae1e7d4b3173b9b203d50c6bac22a5c2a92f8f185"
     },
     {
       "path": "data-governance/trust-scores.json",
       "sha256": "f648727686f1b2dd0262edcef1c259a2efc716aad49aaec68a4661164e18b1da"
+    },
+    {
+      "path": "data-pipelines/async-actions.json",
+      "sha256": "67a87b3bb0a461ad86320804d923f3dcb232b239338aa163351447e95889498b"
+    },
+    {
+      "path": "data-pipelines/projects.json",
+      "sha256": "8f50d3ed5c28a097f29709d76a2895c2b4528be469737d40de62159d048dd7cd"
     },
     {
       "path": "data-qualities.json",
@@ -575,7 +599,7 @@
     },
     {
       "path": "ml.json",
-      "sha256": "f1e2d70d4061a77adc62679827d7ec740c274647e13366145d90835fdd18f662"
+      "sha256": "5fa388ebb4de4add957ade193d0e4aec0322c46371afb4003adf558f30cf6c52"
     },
     {
       "path": "notes.json",
@@ -627,7 +651,7 @@
     },
     {
       "path": "scheduling/tasks.json",
-      "sha256": "39e091a2670b00098be8a83f52a8887831b52a61cfde30cddcd4b4c0b4d42c9f"
+      "sha256": "8b025954b116c4449fc214c96e0751ab5d87bb713aff1bd7b310a515fd75cc65"
     },
     {
       "path": "sharing-tasks.json",
@@ -635,7 +659,7 @@
     },
     {
       "path": "spaces.json",
-      "sha256": "2ea054035f43277a9cd7f7c54df14bc5732d3729e96141fe1c1ca8edcf042939"
+      "sha256": "7f80d272d043a62a5601260d44e5a2b96771db73bb7ff066300d0093446088fe"
     },
     {
       "path": "tasks.json",
